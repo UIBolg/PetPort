@@ -1,13 +1,21 @@
 import { CallIcon } from '../../components/Icons';
 
+const ACCENT_BY_TYPE = {
+  vet: 'var(--color-accent-blue)',
+  vaccine: 'var(--color-accent-blue)',
+  grooming: 'var(--color-accent-pink)',
+  walk: 'var(--color-accent-amber)',
+};
+
 export default function AppointmentCard({ appointment, onClick, showCall = true }) {
+  const accent = ACCENT_BY_TYPE[appointment.type] ?? 'var(--color-primary)';
   return (
     <button
       type="button"
       onClick={onClick}
-      className="w-full bg-white rounded-lg shadow-card overflow-hidden flex text-left"
+      className="w-full bg-white rounded-xl shadow-card border border-black/[0.045] overflow-hidden flex text-left"
     >
-      <span className="w-1.5 bg-primary shrink-0" />
+      <span className="w-1.5 shrink-0" style={{ backgroundColor: accent }} />
       <div className="flex-1 p-4">
         <div className="flex items-start justify-between">
           <p className="text-sm font-medium text-ink">{appointment.title}</p>

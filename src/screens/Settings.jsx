@@ -34,7 +34,7 @@ function Toggle({ checked, onChange }) {
 
 function Card({ title, children }) {
   return (
-    <div className="bg-white rounded-lg shadow-card overflow-hidden">
+    <div className="bg-white rounded-xl shadow-card border border-black/[0.045] overflow-hidden">
       <h2 className="text-sm font-medium text-ink px-4 pt-3.5 pb-2">{title}</h2>
       {children}
     </div>
@@ -77,7 +77,7 @@ export default function Settings() {
       <ScreenHeader title="Settings" size="md" />
 
       <div className="px-6 pb-4 flex flex-col gap-2">
-        <div className="bg-white rounded-lg shadow-card p-4 flex items-center gap-3">
+        <div className="bg-white rounded-xl shadow-card border border-black/[0.045] p-4 flex items-center gap-3">
           <img src={ownerAvatar} alt="Hanna Franci" className="size-13 rounded-full object-cover shrink-0" />
           <div className="flex-1 min-w-0">
             <p className="text-sm font-medium text-ink truncate">Hanna Franci</p>
@@ -92,7 +92,7 @@ export default function Settings() {
           </button>
         </div>
 
-        <div className="bg-white rounded-lg shadow-card p-4">
+        <div className="bg-white rounded-xl shadow-card border border-black/[0.045] p-4">
           <h2 className="text-sm font-medium text-ink mb-3">My Pets</h2>
           <div className="flex items-center gap-2">
             {pets.map((pet) => (
@@ -123,7 +123,7 @@ export default function Settings() {
         <button
           type="button"
           onClick={() => navigate('/login')}
-          className="bg-white rounded-lg shadow-card p-4 flex items-center justify-center gap-2 text-danger text-sm font-medium"
+          className="bg-white rounded-xl shadow-card border border-black/[0.045] p-4 flex items-center justify-center gap-2 text-danger text-sm font-medium"
         >
           <LogoutIcon className="size-4" />
           Log Out

@@ -57,7 +57,7 @@ export default function AllCategories() {
       />
 
       <div className="px-6 mt-1">
-        <div className="flex items-center gap-2 bg-white rounded-lg shadow-card px-3.5 py-2.5">
+        <div className="flex items-center gap-2 bg-white rounded-xl shadow-card border border-black/[0.045] px-3.5 py-2.5">
           <SearchIcon className="size-4 text-muted" />
           <input
             type="text"

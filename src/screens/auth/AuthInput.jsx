@@ -6,7 +6,7 @@ export default function AuthInput({ icon: Icon, type = 'text', isPassword = fals
   const resolvedType = isPassword ? (show ? 'text' : 'password') : type;
 
   return (
-    <div className="flex items-center gap-2 bg-white rounded-lg shadow-card px-3.5 py-3.5">
+    <div className="flex items-center gap-2 bg-white rounded-xl shadow-card border border-black/[0.045] px-3.5 py-3.5">
       <Icon className="size-4.5 text-muted shrink-0" />
       <input
         type={resolvedType}

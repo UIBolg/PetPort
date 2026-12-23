@@ -43,7 +43,7 @@ export default function ItemDetails() {
       />
 
       <div className="px-6 pb-4">
-        <div className="bg-white rounded-lg shadow-card p-4">
+        <div className="bg-white rounded-xl shadow-card border border-black/[0.045] p-4">
           <img src={product.image} alt={product.name} className="w-full aspect-square rounded-lg object-cover" />
 
           <h1 className="text-sm font-medium text-ink mt-4">{product.name}</h1>
@@ -76,7 +76,7 @@ export default function ItemDetails() {
           </div>
         </div>
 
-        <div className="mt-4 bg-white rounded-lg shadow-card p-4">
+        <div className="mt-4 bg-white rounded-xl shadow-card border border-black/[0.045] p-4">
           <h2 className="text-sm font-medium text-ink mb-1.5">Description</h2>
           <p className="text-xs text-muted leading-relaxed whitespace-pre-line">{product.description}</p>
         </div>

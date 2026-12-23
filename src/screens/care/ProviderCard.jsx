@@ -2,7 +2,7 @@ import { CallIcon, PlusIcon } from '../../components/Icons';
 
 export function FeaturedProviderCard({ provider, phone }) {
   return (
-    <div className="bg-primary-tint rounded-lg shadow-card p-3 flex gap-3">
+    <div className="bg-primary-tint rounded-xl shadow-card border border-black/[0.045] p-3 flex gap-3">
       <img src={provider.image} alt={provider.name} className="size-[97px] rounded-lg object-cover shrink-0" />
       <div className="flex-1 min-w-0 py-1">
         <p className="text-xs font-medium text-ink truncate">{provider.name}</p>
@@ -32,7 +32,7 @@ export default function ProviderCard({ provider, onClick }) {
       tabIndex={0}
       onClick={onClick}
       onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && onClick?.()}
-      className="w-full bg-white rounded-lg shadow-card p-3 flex gap-3 text-left cursor-pointer"
+      className="w-full bg-white rounded-xl shadow-card border border-black/[0.045] p-3 flex gap-3 text-left cursor-pointer"
     >
       <img src={provider.image} alt={provider.name} className="size-[97px] rounded-lg object-cover shrink-0" />
       <div className="flex-1 min-w-0 py-1">

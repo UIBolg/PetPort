@@ -40,10 +40,17 @@ export default function CareOverview() {
         <h2 className="text-base font-medium text-ink mb-3">Appointments History</h2>
         <div className="flex flex-col gap-3">
           {appointmentsHistory.map((item) => {
-            const Icon = item.type === 'vet' ? SyringeIcon : ScissorsIcon;
+            const isVet = item.type === 'vet';
+            const Icon = isVet ? SyringeIcon : ScissorsIcon;
             return (
-              <div key={item.id} className="w-full bg-white rounded-lg shadow-card p-4 flex items-center gap-3">
-                <span className="size-6 rounded-full bg-primary-tint flex items-center justify-center text-primary shrink-0">
+              <div key={item.id} className="w-full bg-white rounded-xl shadow-card border border-black/[0.045] p-4 flex items-center gap-3">
+                <span
+                  className="size-6 rounded-full flex items-center justify-center shrink-0"
+                  style={{
+                    backgroundColor: isVet ? 'var(--color-accent-blue-tint)' : 'var(--color-accent-pink-tint)',
+                    color: isVet ? 'var(--color-accent-blue)' : 'var(--color-accent-pink)',
+                  }}
+                >
                   <Icon className="size-3.5" />
                 </span>
                 <div className="flex-1">

@@ -29,7 +29,7 @@ export default function Cart() {
       ) : (
         <div className="px-6 pb-4 flex flex-col gap-3">
           {cartItems.map((item) => (
-            <div key={item.id} className="bg-white rounded-lg shadow-card p-3 flex gap-3">
+            <div key={item.id} className="bg-white rounded-xl shadow-card border border-black/[0.045] p-3 flex gap-3">
               <img src={item.image} alt={item.name} className="size-16 rounded-lg object-cover shrink-0" />
               <div className="flex-1 min-w-0">
                 <p className="text-xs font-medium text-ink line-clamp-2">{item.name}</p>
@@ -49,7 +49,7 @@ export default function Cart() {
             </div>
           ))}
 
-          <div className="bg-white rounded-lg shadow-card p-4 mt-2 flex flex-col gap-2">
+          <div className="bg-white rounded-xl shadow-card border border-black/[0.045] p-4 mt-2 flex flex-col gap-2">
             <div className="flex items-center justify-between text-xs text-ink">
               <span>Delivery Fee</span>
               <span>{orderSummary.deliveryFee.toFixed(2)} JOD</span>

@@ -7,6 +7,7 @@
   --color-primary: #999AFF;
   --color-primary-soft: #D4C9FF;
   --color-primary-tint: rgba(153, 154, 255, 0.3);
+  --color-primary-dark: #7A7BE8;
   --color-ink: #353A40;
   --color-muted: #ADADAD;
   --color-surface: #F9F9F9;
@@ -14,8 +15,18 @@
   --color-danger: #FF3B30;
   --color-success: #34C759;
 
-  --shadow-card: 0px 6px 10px -3px rgba(173, 173, 173, 0.2);
-  --shadow-button: 0px 10px 15px -3px rgba(153, 154, 255, 0.4);
+  --color-accent-blue: #6FA3D8;
+  --color-accent-blue-tint: rgba(111, 163, 216, 0.18);
+  --color-accent-pink: #EC9BBB;
+  --color-accent-pink-tint: rgba(236, 155, 187, 0.18);
+  --color-accent-amber: #F2B35C;
+  --color-accent-amber-tint: rgba(242, 179, 92, 0.18);
+
+  --color-card-border: rgba(53, 58, 64, 0.045);
+
+  --shadow-card: 0px 1px 2px 0px rgba(32, 32, 55, 0.04), 0px 10px 18px -8px rgba(153, 154, 255, 0.28);
+  --shadow-card-tight: 0px 1px 1px 0px rgba(32, 32, 55, 0.05), 0px 4px 8px -3px rgba(153, 154, 255, 0.22);
+  --shadow-button: 0px 12px 18px -6px rgba(122, 123, 232, 0.45);
 }
 
 html, body {

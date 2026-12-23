@@ -5,7 +5,7 @@ import { pets, reminders, medicalHistory } from '../../data/mockData';
 
 function InfoTile({ label, value }) {
   return (
-    <div className="bg-primary-tint rounded-lg shadow-card px-4 py-3.5">
+    <div className="bg-primary-tint rounded-xl shadow-card border border-black/[0.045] px-4 py-3.5">
       <p className="text-xs font-medium text-ink">{label}</p>
       <p className="text-[10px] text-ink mt-1.5">{value}</p>
     </div>
@@ -88,12 +88,12 @@ export default function PetDashboard() {
       </div>
 
       <div className="px-6 mt-3 grid grid-cols-2 gap-3">
-        <div className="bg-primary-tint rounded-lg shadow-card p-4 flex flex-col items-center">
+        <div className="bg-primary-tint rounded-xl shadow-card border border-black/[0.045] p-4 flex flex-col items-center">
           <p className="text-xs font-medium text-ink self-start">Activity Level</p>
           <ActivityRing percent={pet.activityPercent} />
           <p className="text-[10px] font-medium text-ink mt-1">{pet.stepsToday} Steps Today</p>
         </div>
-        <div className="bg-primary-tint rounded-lg shadow-card p-4">
+        <div className="bg-primary-tint rounded-xl shadow-card border border-black/[0.045] p-4">
           <p className="text-xs font-medium text-ink">
             Weight <span className="font-bold">{pet.weight}</span>
           </p>
@@ -127,7 +127,7 @@ export default function PetDashboard() {
       <div className="px-6 mt-2 flex flex-col gap-2">
         {petReminders.length === 0 && <p className="text-xs text-muted">No reminders set.</p>}
         {petReminders.map((r) => (
-          <div key={r.id} className="bg-white rounded-lg shadow-card p-4 flex items-center gap-3">
+          <div key={r.id} className="bg-white rounded-xl shadow-card border border-black/[0.045] p-4 flex items-center gap-3">
             <span className="size-6 rounded-full bg-primary-tint shrink-0" />
             <div>
               <p className="text-sm font-medium text-ink">{r.title}</p>
@@ -142,7 +142,7 @@ export default function PetDashboard() {
         <button
           type="button"
           onClick={() => navigate(`/profile/${pet.id}/medical`)}
-          className="w-full bg-white rounded-lg shadow-card px-4 py-3 flex items-center justify-between text-left"
+          className="w-full bg-white rounded-xl shadow-card border border-black/[0.045] px-4 py-3 flex items-center justify-between text-left"
         >
           <span className="text-xs font-medium text-ink">Medical History</span>
           <span className="flex items-center gap-0.5 text-[10px] font-medium text-primary">
@@ -151,7 +151,7 @@ export default function PetDashboard() {
           </span>
         </button>
 
-        <div className="bg-white rounded-lg shadow-card px-4 py-3 mt-2">
+        <div className="bg-white rounded-xl shadow-card border border-black/[0.045] px-4 py-3 mt-2">
           <p className="text-xs font-medium text-ink mb-2">Allergies</p>
           <div className="flex flex-wrap gap-2">
             {noAllergies ? (

@@ -56,7 +56,7 @@ export default function Dashboard() {
           <button
             type="button"
             onClick={() => navigate('/care/upcoming')}
-            className="w-full bg-primary rounded-lg shadow-card p-4 flex items-center justify-between text-left"
+            className="w-full bg-primary rounded-xl shadow-card border border-black/[0.045] p-4 flex items-center justify-between text-left"
           >
             <div>
               <div className="flex items-center gap-2 text-white">
@@ -82,15 +82,22 @@ export default function Dashboard() {
           </div>
           <div className="flex flex-col gap-3">
             {reminders.map((reminder) => {
-              const Icon = reminder.type === 'medication' ? PillIcon : ScissorsIcon;
+              const isMedication = reminder.type === 'medication';
+              const Icon = isMedication ? PillIcon : ScissorsIcon;
               return (
                 <button
                   key={reminder.id}
                   type="button"
                   onClick={() => navigate('/calendar')}
-                  className="w-full bg-white rounded-lg shadow-card p-4 flex items-center gap-3 text-left"
+                  className="w-full bg-white rounded-xl shadow-card border border-black/[0.045] p-4 flex items-center gap-3 text-left"
                 >
-                  <span className="size-6 rounded-full bg-primary-tint flex items-center justify-center text-primary shrink-0">
+                  <span
+                    className="size-6 rounded-full flex items-center justify-center shrink-0"
+                    style={{
+                      backgroundColor: isMedication ? 'var(--color-accent-blue-tint)' : 'var(--color-accent-pink-tint)',
+                      color: isMedication ? 'var(--color-accent-blue)' : 'var(--color-accent-pink)',
+                    }}
+                  >
                     <Icon className="size-3.5" />
                   </span>
                   <div className="flex-1">
@@ -113,7 +120,7 @@ export default function Dashboard() {
               Go store
             </button>
           </div>
-          <div className="w-full bg-white rounded-lg shadow-card p-4 flex items-center gap-3">
+          <div className="w-full bg-white rounded-xl shadow-card border border-black/[0.045] p-4 flex items-center gap-3">
             <span className="size-6 rounded-full bg-primary-tint flex items-center justify-center text-primary shrink-0 text-sm">
               🦴
             </span>
@@ -140,7 +147,7 @@ export default function Dashboard() {
                   <div>{activity.time}</div>
                   <div className="text-xs">{activity.period}</div>
                 </div>
-                <div className="flex-1 bg-primary-tint rounded-lg shadow-card px-4 py-3">
+                <div className="flex-1 bg-primary-tint rounded-xl shadow-card border border-black/[0.045] px-4 py-3">
                   <p className="text-sm font-medium text-ink">{activity.title}</p>
                   <p className="text-xs text-ink">{activity.duration}</p>
                 </div>
