@@ -5,6 +5,8 @@ import PhoneFrame from './components/PhoneFrame';
 import Onboarding1 from './screens/onboarding/Onboarding1';
 import Onboarding2 from './screens/onboarding/Onboarding2';
 import Onboarding3 from './screens/onboarding/Onboarding3';
+import Login from './screens/auth/Login';
+import SignUp from './screens/auth/SignUp';
 import Dashboard from './screens/Dashboard';
 import CalendarDaily from './screens/calendar/CalendarDaily';
 import CalendarList from './screens/calendar/CalendarList';
@@ -34,6 +36,8 @@ export default function App() {
             <Route path="/onboarding" element={<Onboarding1 />} />
             <Route path="/onboarding/2" element={<Onboarding2 />} />
             <Route path="/onboarding/3" element={<Onboarding3 />} />
+            <Route path="/login" element={<Login />} />
+            <Route path="/signup" element={<SignUp />} />
 
             <Route path="/home" element={<Dashboard />} />
 

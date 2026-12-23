@@ -334,3 +334,30 @@ export function GlobeIcon({ className }) {
     </svg>
   );
 }
+
+export function MailIcon({ className }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} {...base}>
+      <rect x="3.5" y="5.5" width="17" height="13" rx="2" />
+      <path d="m4.5 7 7.5 6 7.5-6" />
+    </svg>
+  );
+}
+
+export function EyeIcon({ className, open = true }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} {...base}>
+      <path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z" />
+      <circle cx="12" cy="12" r="3" />
+      {!open && <path d="M4 4 20 20" />}
+    </svg>
+  );
+}
+
+export function BackArrowIcon({ className }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} {...base}>
+      <path d="M15 5 8 12l7 7" />
+    </svg>
+  );
+}

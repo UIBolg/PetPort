@@ -11,9 +11,9 @@ export default function Onboarding3() {
       subtitle="Buy supplies, find vets & access emergency help anytime."
       dotIndex={2}
       primaryLabel="Get Started"
-      onPrimary={() => navigate('/home')}
+      onPrimary={() => navigate('/signup')}
       secondaryLabel="Login"
-      onSecondary={() => navigate('/home')}
+      onSecondary={() => navigate('/login')}
     />
   );
 }
