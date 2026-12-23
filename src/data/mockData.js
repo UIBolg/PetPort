@@ -50,8 +50,8 @@ export const pets = [
 ];
 
 export const reminders = [
-  { id: 1, petId: 'max', title: 'Medication', time: '2:00 PM', type: 'medication' },
-  { id: 2, petId: 'lucy', title: 'Grooming', time: '4:00 PM', type: 'grooming' },
+  { id: 1, petId: 'max', title: 'Medication', subtitle: "Max's daily vitamins", time: '2:00 PM', type: 'medication' },
+  { id: 2, petId: 'lucy', title: 'Grooming', subtitle: 'Time for a little freshen-up', time: '4:00 PM', type: 'grooming' },
 ];
 
 export const appointments = [
@@ -59,6 +59,7 @@ export const appointments = [
     id: 1,
     petId: 'max',
     title: 'SDD Vaccine',
+    tagline: 'A little protection goes a long way.',
     date: '2025-03-31',
     time: '2:00 PM',
     type: 'vaccine',

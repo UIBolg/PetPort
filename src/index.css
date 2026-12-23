@@ -27,6 +27,8 @@
   --color-gold-soft: #E4C988;
   --color-gold-tint: rgba(201, 163, 87, 0.14);
 
+  --color-warm-text: #D98B4E;
+
   --color-card-border: rgba(53, 58, 64, 0.045);
 
   --gradient-primary: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);

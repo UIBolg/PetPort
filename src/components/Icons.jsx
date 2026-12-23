@@ -361,3 +361,28 @@ export function BackArrowIcon({ className }) {
     </svg>
   );
 }
+
+export function ClockIcon({ className }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} {...base}>
+      <circle cx="12" cy="12" r="8.5" />
+      <path d="M12 7.5V12l3 2" />
+    </svg>
+  );
+}
+
+export function ArrowRightIcon({ className }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} {...base}>
+      <path d="M4 12h15M13 6l6 6-6 6" />
+    </svg>
+  );
+}
+
+export function SparkleIcon({ className }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} fill="currentColor">
+      <path d="M11 2c.4 3.3 1.3 5.7 2.7 7.1 1.4 1.4 3.8 2.3 7.1 2.7-3.3.4-5.7 1.3-7.1 2.7-1.4 1.4-2.3 3.8-2.7 7.1-.4-3.3-1.3-5.7-2.7-7.1C6.9 13.1 4.5 12.2 1.2 11.8c3.3-.4 5.7-1.3 7.1-2.7C9.7 7.7 10.6 5.3 11 2Z" />
+    </svg>
+  );
+}
