@@ -1,60 +1,71 @@
+import vet1Background from '../../assets/illustrations/onboarding1/background.svg';
+import vet1Table from '../../assets/illustrations/onboarding1/table.svg';
+import vet1Characters from '../../assets/illustrations/onboarding1/characters.svg';
+
+import care2Background from '../../assets/illustrations/onboarding2/background.svg';
+import care2Floor from '../../assets/illustrations/onboarding2/floor.svg';
+import care2NailClippers from '../../assets/illustrations/onboarding2/nail-clippers.svg';
+import care2Ball from '../../assets/illustrations/onboarding2/ball.svg';
+import care2DogFood from '../../assets/illustrations/onboarding2/dog-food.svg';
+import care2Hairdryer from '../../assets/illustrations/onboarding2/hairdryer.svg';
+import care2Dog from '../../assets/illustrations/onboarding2/dog.svg';
+import care2Bubbles from '../../assets/illustrations/onboarding2/bubbles.svg';
+import care2Comb from '../../assets/illustrations/onboarding2/comb.svg';
+import care2Bone from '../../assets/illustrations/onboarding2/bone.svg';
+import care2Scissors from '../../assets/illustrations/onboarding2/scissors.svg';
+
+import food3Background from '../../assets/illustrations/onboarding3/background.svg';
+import food3Bag from '../../assets/illustrations/onboarding3/food-bag.svg';
+import food3Cans from '../../assets/illustrations/onboarding3/food-cans.svg';
+import food3Plate from '../../assets/illustrations/onboarding3/food-plate.svg';
+import food3Floor from '../../assets/illustrations/onboarding3/floor.svg';
+import food3Snacks from '../../assets/illustrations/onboarding3/snacks.svg';
+
+function Layer({ src, inset, alt = '' }) {
+  return (
+    <div className="absolute" style={{ inset }}>
+      <img src={src} alt={alt} className="absolute inset-0 block w-full h-full max-w-none" />
+    </div>
+  );
+}
+
 export function VetIllustration() {
   return (
-    <svg viewBox="0 0 287 287" className="w-full h-full">
-      <circle cx="143.5" cy="150" r="120" fill="#EFEFFF" />
-      <circle cx="143.5" cy="150" r="86" fill="#D4C9FF" opacity="0.5" />
-      <rect x="70" y="150" width="60" height="80" rx="10" fill="#F4B860" />
-      <circle cx="100" cy="140" r="26" fill="#F4B860" />
-      <circle cx="90" cy="132" r="4" fill="#353A40" />
-      <circle cx="110" cy="132" r="4" fill="#353A40" />
-      <path d="M92 148q8 8 16 0" stroke="#353A40" strokeWidth="2.5" fill="none" strokeLinecap="round" />
-      <rect x="150" y="90" width="70" height="140" rx="14" fill="#FFFFFF" />
-      <circle cx="185" cy="130" r="28" fill="#F2C9A0" />
-      <rect x="160" y="150" width="50" height="70" rx="10" fill="#999AFF" />
-      <path d="M177 100q8-14 16 0" stroke="#5b3a1a" strokeWidth="6" fill="none" strokeLinecap="round" />
-      <circle cx="176" cy="128" r="2.5" fill="#353A40" />
-      <circle cx="194" cy="128" r="2.5" fill="#353A40" />
-      <path d="M178 168h14M185 161v14" stroke="#FFFFFF" strokeWidth="4" strokeLinecap="round" />
-      <circle cx="200" cy="215" r="9" fill="#999AFF" />
-      <path d="M196 215h8M200 211v8" stroke="#fff" strokeWidth="2" strokeLinecap="round" />
-    </svg>
+    <div className="relative size-[287px] overflow-hidden">
+      <Layer src={vet1Background} inset="8.77% 3.22% 6.58% 2.73%" />
+      <Layer src={vet1Table} inset="93.39% 7.57% 6.5% 7.71%" />
+      <Layer src={vet1Characters} inset="16.5% 10.9% 3.54% 15.8%" />
+    </div>
   );
 }
 
 export function RemindersIllustration() {
   return (
-    <svg viewBox="0 0 287 287" className="w-full h-full">
-      <circle cx="143.5" cy="150" r="120" fill="#EFEFFF" />
-      <rect x="90" y="150" width="110" height="80" rx="14" fill="#999AFF" opacity="0.9" />
-      <ellipse cx="145" cy="150" rx="55" ry="18" fill="#D4C9FF" />
-      <circle cx="145" cy="120" r="34" fill="#B5764A" />
-      <circle cx="130" cy="112" r="8" fill="#B5764A" />
-      <circle cx="160" cy="112" r="8" fill="#B5764A" />
-      <circle cx="134" cy="122" r="3" fill="#2b1a10" />
-      <circle cx="156" cy="122" r="3" fill="#2b1a10" />
-      <ellipse cx="145" cy="132" rx="6" ry="4" fill="#2b1a10" />
-      <circle cx="100" cy="90" r="16" fill="#999AFF" opacity="0.6" />
-      <circle cx="195" cy="95" r="12" fill="#D4C9FF" />
-      <rect x="60" y="200" width="24" height="24" rx="6" fill="#999AFF" opacity="0.5" />
-      <rect x="205" y="185" width="20" height="20" rx="10" fill="#999AFF" opacity="0.6" />
-    </svg>
+    <div className="relative size-[287px] overflow-hidden">
+      <Layer src={care2Background} inset="7.08% 5.54% 10.87% 5.6%" />
+      <Layer src={care2Floor} inset="92.46% 8.1% 7.44% 8.42%" />
+      <Layer src={care2NailClippers} inset="16.79% 18.99% 68.16% 72.33%" />
+      <Layer src={care2Ball} inset="19.6% 70.46% 69.45% 18.59%" />
+      <Layer src={care2DogFood} inset="10.51% 38.49% 76.93% 39.58%" />
+      <Layer src={care2Hairdryer} inset="33.3% 73.3% 43.63% 6.15%" />
+      <Layer src={care2Dog} inset="37.96% 22.45% 7.49% 22.27%" />
+      <Layer src={care2Bubbles} inset="30.92% 20.35% 38.26% 27.43%" />
+      <Layer src={care2Comb} inset="61.52% 80.67% 20.57% 9.96%" />
+      <Layer src={care2Bone} inset="63.06% 7.13% 20.66% 83.77%" />
+      <Layer src={care2Scissors} inset="33.81% 7.03% 47.03% 79.13%" />
+    </div>
   );
 }
 
 export function SuppliesIllustration() {
   return (
-    <svg viewBox="0 0 287 287" className="w-full h-full">
-      <circle cx="143.5" cy="150" r="120" fill="#EFEFFF" />
-      <rect x="95" y="90" width="90" height="120" rx="10" fill="#353A40" />
-      <rect x="95" y="90" width="90" height="26" rx="10" fill="#999AFF" />
-      <text x="140" y="108" textAnchor="middle" fontSize="11" fill="#fff" fontWeight="700">5K</text>
-      <text x="140" y="150" textAnchor="middle" fontSize="14" fill="#fff" fontWeight="700">DOG</text>
-      <text x="140" y="166" textAnchor="middle" fontSize="14" fill="#fff" fontWeight="700">FOOD</text>
-      <rect x="115" y="180" width="50" height="14" rx="3" fill="#fff" />
-      <path d="M110 210h70l-8 40h-54l-8-40Z" fill="#999AFF" />
-      <circle cx="145" cy="225" r="10" fill="#fff" />
-      <rect x="200" y="130" width="55" height="60" rx="8" fill="#D4C9FF" />
-      <rect x="60" y="150" width="45" height="50" rx="8" fill="#F4B860" opacity="0.7" />
-    </svg>
+    <div className="relative size-[287px] overflow-hidden">
+      <Layer src={food3Background} inset="7.2% 5.89% 7.06% 12.44%" />
+      <Layer src={food3Bag} inset="18.46% 40.18% 7.03% 8.65%" />
+      <Layer src={food3Cans} inset="64.12% 6.26% 7.03% 67.33%" />
+      <Layer src={food3Plate} inset="68.28% 27.43% 7.03% 28.49%" />
+      <Layer src={food3Floor} inset="92.84% 7.62% 6.96% 7.62%" />
+      <Layer src={food3Snacks} inset="88.62% 14.2% 5.07% 24.52%" />
+    </div>
   );
 }
