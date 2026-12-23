@@ -251,6 +251,81 @@ export function PhotosIcon({ className }) {
   );
 }
 
+export function FilterIcon({ className }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} {...base}>
+      <path d="M3 6h18M3 12h18M3 18h18" />
+      <circle cx="8" cy="6" r="1.8" fill="currentColor" stroke="none" />
+      <circle cx="16" cy="12" r="1.8" fill="currentColor" stroke="none" />
+      <circle cx="10" cy="18" r="1.8" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
+
+export function ChevronDownIcon({ className }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} {...base}>
+      <path d="M5 9l7 7 7-7" />
+    </svg>
+  );
+}
+
+export function InfoIcon({ className }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} {...base}>
+      <circle cx="12" cy="12" r="8.5" />
+      <path d="M12 11v5.5" />
+      <circle cx="12" cy="7.8" r="0.15" fill="currentColor" />
+    </svg>
+  );
+}
+
+export function LocationIcon({ className }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} fill="currentColor">
+      <path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z" />
+    </svg>
+  );
+}
+
+export function BasketIcon({ className }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} {...base}>
+      <path d="M4 9h16l-1.5 9.5a2 2 0 0 1-2 1.7H7.5a2 2 0 0 1-2-1.7L4 9Z" />
+      <path d="M8 9V7a4 4 0 0 1 8 0v2M8 13v3M12 13v3M16 13v3" />
+    </svg>
+  );
+}
+
+export function FoodBowlIcon({ className }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} {...base}>
+      <path d="M3 11h18a9 7 0 0 1-9 7 9 7 0 0 1-9-7Z" />
+      <path d="M7 11a5 3.2 0 0 1 10 0" />
+      <path d="M9.5 5.5 11 8M14.5 5.5 13 8" />
+    </svg>
+  );
+}
+
+export function YarnBallIcon({ className }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} {...base}>
+      <circle cx="12" cy="12" r="7.5" />
+      <path d="M6 9c3 1.5 9 1.5 12 0M5.2 14c3.5 2 10.1 2 13.6 0M9 5.3c-1.8 3-1.8 11.4 0 14.4M15 5.3c1.8 3 1.8 11.4 0 14.4" />
+    </svg>
+  );
+}
+
+export function GroomingBottleIcon({ className }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} {...base}>
+      <rect x="7" y="8.5" width="10" height="12.5" rx="2" />
+      <path d="M9.5 8.5V5a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v3.5" />
+      <path d="M17 11.5 20 9" />
+    </svg>
+  );
+}
+
 export function GlobeIcon({ className }) {
   return (
     <svg viewBox="0 0 24 24" className={className} {...base}>

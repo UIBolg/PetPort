@@ -1,6 +1,6 @@
 import { CallIcon } from '../../components/Icons';
 
-export default function AppointmentCard({ appointment, onClick }) {
+export default function AppointmentCard({ appointment, onClick, showCall = true }) {
   return (
     <button
       type="button"
@@ -20,10 +20,12 @@ export default function AppointmentCard({ appointment, onClick }) {
             <p>{appointment.address}</p>
             <p className="mt-0.5">{appointment.day}</p>
           </div>
-          <span className="shrink-0 flex items-center gap-1 bg-primary-tint text-primary text-[10px] font-medium rounded px-2 py-1">
-            <CallIcon className="size-3" />
-            Call
-          </span>
+          {showCall && (
+            <span className="shrink-0 flex items-center gap-1 bg-primary-tint text-primary text-[10px] font-medium rounded px-2 py-1">
+              <CallIcon className="size-3" />
+              Call
+            </span>
+          )}
         </div>
       </div>
     </button>
