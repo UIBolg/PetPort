@@ -66,7 +66,7 @@ export default function MedicalHistory() {
 
       <div className="px-6 mt-4 pb-4 flex flex-col gap-3">
         {filtered.map((r) => (
-          <div key={r.id} className="bg-white rounded-xl shadow-card border border-black/[0.045] overflow-hidden flex">
+          <div key={r.id} className="bg-card rounded-xl shadow-card border border-black/[0.045] overflow-hidden flex">
             <span className="w-1 bg-primary shrink-0" />
             <div className="flex-1 p-4 flex items-center justify-between gap-3">
               <div>

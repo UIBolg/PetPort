@@ -48,7 +48,7 @@ export default function CalendarDaily() {
             >
               <div className="flex items-center gap-1.5">
                 {event.type === 'walk' && (
-                  <span className="size-2.5 rounded-sm border border-primary-tint bg-white flex items-center justify-center shrink-0">
+                  <span className="size-2.5 rounded-sm border border-primary-tint bg-card flex items-center justify-center shrink-0">
                     {event.done && <CheckIcon className="size-2 text-ink" />}
                   </span>
                 )}

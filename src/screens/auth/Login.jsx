@@ -27,8 +27,8 @@ export default function Login() {
             navigate('/home');
           }}
         >
-          <AuthInput icon={MailIcon} type="email" placeholder="Email" required autoComplete="email" />
-          <AuthInput icon={LockIcon} isPassword placeholder="Password" required autoComplete="current-password" />
+          <AuthInput icon={MailIcon} type="email" placeholder="Email" autoComplete="email" />
+          <AuthInput icon={LockIcon} isPassword placeholder="Password" autoComplete="current-password" />
 
           <button type="button" className="self-end text-sm font-medium text-primary">
             Forgot Password?

@@ -20,7 +20,7 @@ export default function CareTabs() {
             type="button"
             onClick={() => navigate(tab.to)}
             className={`flex-1 h-11 rounded-lg text-sm font-medium shadow-card ${
-              active ? 'bg-primary-tint border border-primary text-ink' : 'bg-white text-ink'
+              active ? 'bg-primary-tint border border-primary text-ink' : 'bg-card text-ink'
             }`}
           >
             {tab.label}

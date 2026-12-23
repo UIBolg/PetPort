@@ -13,7 +13,7 @@ export default function AppointmentCard({ appointment, onClick, showCall = true 
     <button
       type="button"
       onClick={onClick}
-      className="w-full bg-white rounded-xl shadow-card border border-black/[0.045] overflow-hidden flex text-left"
+      className="w-full bg-card rounded-xl shadow-card border border-black/[0.045] overflow-hidden flex text-left"
     >
       <span className="w-1.5 shrink-0" style={{ backgroundColor: accent }} />
       <div className="flex-1 p-4">

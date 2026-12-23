@@ -33,7 +33,7 @@ export default function StoreHome() {
       </div>
 
       <div className="px-6 mt-4">
-        <div className="flex items-center gap-2 bg-white rounded-xl shadow-card border border-black/[0.045] px-3.5 py-2.5">
+        <div className="flex items-center gap-2 bg-card rounded-xl shadow-card border border-black/[0.045] px-3.5 py-2.5">
           <SearchIcon className="size-4 text-muted" />
           <input
             type="text"
@@ -55,7 +55,7 @@ export default function StoreHome() {
                 onClick={() => navigate('/store/categories', { state: { category: cat } })}
                 className="flex flex-col items-center gap-1.5"
               >
-                <span className="size-16 rounded-lg bg-white shadow-card flex items-center justify-center">
+                <span className="size-16 rounded-lg bg-card shadow-card flex items-center justify-center">
                   <Icon className="size-7 text-ink" />
                 </span>
                 <span className="text-xs font-medium text-ink">{cat}</span>
@@ -68,7 +68,7 @@ export default function StoreHome() {
       {orderAgain && (
         <div className="px-6 mt-6">
           <h2 className="text-base font-medium text-ink mb-3">Order Again</h2>
-          <div className="bg-white rounded-xl shadow-card border border-black/[0.045] p-3 flex items-center gap-3">
+          <div className="bg-card rounded-xl shadow-card border border-black/[0.045] p-3 flex items-center gap-3">
             <img src={orderAgain.image} alt={orderAgain.name} className="size-[61px] rounded-lg object-cover shrink-0" />
             <div className="flex-1 min-w-0">
               <p className="text-sm font-medium text-ink">{orderAgain.name}</p>
@@ -113,7 +113,7 @@ export default function StoreHome() {
           <button
             type="button"
             onClick={() => navigate(`/store/item/${recommended.id}`)}
-            className="w-full bg-white rounded-xl shadow-card border border-black/[0.045] p-3 flex items-center gap-3 text-left"
+            className="w-full bg-card rounded-xl shadow-card border border-black/[0.045] p-3 flex items-center gap-3 text-left"
           >
             <img src={recommended.image} alt={recommended.name} className="size-[61px] rounded-lg object-cover shrink-0" />
             <div className="flex-1 min-w-0">

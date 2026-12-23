@@ -60,7 +60,7 @@ export default function Dashboard() {
           >
             <div>
               <div className="flex items-center gap-2 text-white">
-                <span className="size-6 rounded-full bg-white/30 flex items-center justify-center shrink-0">
+                <span className="size-6 rounded-full bg-card/30 flex items-center justify-center shrink-0">
                   <SyringeIcon className="size-3.5" />
                 </span>
                 <span className="text-sm font-medium">{nextAppointment.title}</span>
@@ -89,7 +89,7 @@ export default function Dashboard() {
                   key={reminder.id}
                   type="button"
                   onClick={() => navigate('/calendar')}
-                  className="w-full bg-white rounded-xl shadow-card border border-black/[0.045] p-4 flex items-center gap-3 text-left"
+                  className="w-full bg-card rounded-xl shadow-card border border-black/[0.045] p-4 flex items-center gap-3 text-left"
                 >
                   <span
                     className="size-6 rounded-full flex items-center justify-center shrink-0"
@@ -120,7 +120,7 @@ export default function Dashboard() {
               Go store
             </button>
           </div>
-          <div className="w-full bg-white rounded-xl shadow-card border border-black/[0.045] p-4 flex items-center gap-3">
+          <div className="w-full bg-card rounded-xl shadow-card border border-black/[0.045] p-4 flex items-center gap-3">
             <span className="size-6 rounded-full bg-primary-tint flex items-center justify-center text-primary shrink-0 text-sm">
               🦴
             </span>

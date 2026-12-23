@@ -51,7 +51,7 @@ export default function SalonDetailScreen({ initialTab = 'About' }) {
       <ScreenHeader title="Grooming" size="md" />
 
       <div className="px-6 pb-4">
-        <div className="bg-white rounded-xl shadow-card border border-black/[0.045] p-4 flex flex-col gap-3">
+        <div className="bg-card rounded-xl shadow-card border border-black/[0.045] p-4 flex flex-col gap-3">
           <div className="flex gap-3">
             <img src={salon.image} alt={salon.name} className="w-[127px] h-[79px] rounded-lg object-cover shrink-0" />
             <div className="flex-1 min-w-0">
@@ -73,7 +73,7 @@ export default function SalonDetailScreen({ initialTab = 'About' }) {
           </div>
         </div>
 
-        <div className="bg-white rounded-xl shadow-card border border-black/[0.045] mt-4 overflow-hidden">
+        <div className="bg-card rounded-xl shadow-card border border-black/[0.045] mt-4 overflow-hidden">
           <div className="flex border-b border-surface-alt px-2">
             {TABS.map((tab) => (
               <button
@@ -124,7 +124,7 @@ export default function SalonDetailScreen({ initialTab = 'About' }) {
           </div>
         </div>
 
-        <div className="bg-white rounded-xl shadow-card border border-black/[0.045] mt-4 p-4">
+        <div className="bg-card rounded-xl shadow-card border border-black/[0.045] mt-4 p-4">
           <p className="text-xs font-medium text-ink">Working Hours</p>
           <p className="text-xs text-muted mt-1">{salon.hours}</p>
 

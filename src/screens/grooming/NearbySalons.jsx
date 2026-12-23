@@ -9,7 +9,7 @@ function FilterChip({ label, withChevron }) {
   return (
     <button
       type="button"
-      className="shrink-0 flex items-center gap-1 bg-white shadow-card rounded-xl border border-black/[0.045] px-3.5 py-2 text-[10px] font-medium text-ink"
+      className="shrink-0 flex items-center gap-1 bg-card shadow-card rounded-xl border border-black/[0.045] px-3.5 py-2 text-[10px] font-medium text-ink"
     >
       {label}
       {withChevron && <ChevronDownIcon className="size-2.5" />}
@@ -26,7 +26,7 @@ export default function NearbySalons() {
       <ScreenHeader title="Grooming" size="md" onBack={() => navigate('/care/grooming')} />
 
       <div className="px-6 mt-1">
-        <div className="flex items-center gap-2 bg-white rounded-xl shadow-card border border-black/[0.045] px-3.5 py-2.5">
+        <div className="flex items-center gap-2 bg-card rounded-xl shadow-card border border-black/[0.045] px-3.5 py-2.5">
           <SearchIcon className="size-4 text-muted" />
           <input
             type="text"

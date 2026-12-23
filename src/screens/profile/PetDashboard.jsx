@@ -127,7 +127,7 @@ export default function PetDashboard() {
       <div className="px-6 mt-2 flex flex-col gap-2">
         {petReminders.length === 0 && <p className="text-xs text-muted">No reminders set.</p>}
         {petReminders.map((r) => (
-          <div key={r.id} className="bg-white rounded-xl shadow-card border border-black/[0.045] p-4 flex items-center gap-3">
+          <div key={r.id} className="bg-card rounded-xl shadow-card border border-black/[0.045] p-4 flex items-center gap-3">
             <span className="size-6 rounded-full bg-primary-tint shrink-0" />
             <div>
               <p className="text-sm font-medium text-ink">{r.title}</p>
@@ -142,7 +142,7 @@ export default function PetDashboard() {
         <button
           type="button"
           onClick={() => navigate(`/profile/${pet.id}/medical`)}
-          className="w-full bg-white rounded-xl shadow-card border border-black/[0.045] px-4 py-3 flex items-center justify-between text-left"
+          className="w-full bg-card rounded-xl shadow-card border border-black/[0.045] px-4 py-3 flex items-center justify-between text-left"
         >
           <span className="text-xs font-medium text-ink">Medical History</span>
           <span className="flex items-center gap-0.5 text-[10px] font-medium text-primary">
@@ -151,7 +151,7 @@ export default function PetDashboard() {
           </span>
         </button>
 
-        <div className="bg-white rounded-xl shadow-card border border-black/[0.045] px-4 py-3 mt-2">
+        <div className="bg-card rounded-xl shadow-card border border-black/[0.045] px-4 py-3 mt-2">
           <p className="text-xs font-medium text-ink mb-2">Allergies</p>
           <div className="flex flex-wrap gap-2">
             {noAllergies ? (

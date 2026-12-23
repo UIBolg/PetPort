@@ -43,7 +43,7 @@ export default function CareOverview() {
             const isVet = item.type === 'vet';
             const Icon = isVet ? SyringeIcon : ScissorsIcon;
             return (
-              <div key={item.id} className="w-full bg-white rounded-xl shadow-card border border-black/[0.045] p-4 flex items-center gap-3">
+              <div key={item.id} className="w-full bg-card rounded-xl shadow-card border border-black/[0.045] p-4 flex items-center gap-3">
                 <span
                   className="size-6 rounded-full flex items-center justify-center shrink-0"
                   style={{

@@ -8,7 +8,7 @@ function FilterPill({ label }) {
   return (
     <button
       type="button"
-      className="flex items-center gap-1 bg-white shadow-card rounded-xl border border-black/[0.045] px-3.5 py-2 text-[10px] font-medium text-ink"
+      className="flex items-center gap-1 bg-card shadow-card rounded-xl border border-black/[0.045] px-3.5 py-2 text-[10px] font-medium text-ink"
     >
       {label}
       <ChevronDownIcon className="size-2.5" />

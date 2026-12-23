@@ -16,7 +16,7 @@ function CategoryCard({ cat, active, onClick }) {
     <button type="button" onClick={onClick} className="flex flex-col items-center gap-1.5">
       <span
         className={`size-16 rounded-lg flex items-center justify-center shadow-card ${
-          active ? 'bg-primary-tint border-2 border-primary' : 'bg-white'
+          active ? 'bg-primary-tint border-2 border-primary' : 'bg-card'
         }`}
       >
         <Icon className={`size-7 ${active ? 'text-primary' : 'text-ink'}`} />
@@ -57,7 +57,7 @@ export default function AllCategories() {
       />
 
       <div className="px-6 mt-1">
-        <div className="flex items-center gap-2 bg-white rounded-xl shadow-card border border-black/[0.045] px-3.5 py-2.5">
+        <div className="flex items-center gap-2 bg-card rounded-xl shadow-card border border-black/[0.045] px-3.5 py-2.5">
           <SearchIcon className="size-4 text-muted" />
           <input
             type="text"

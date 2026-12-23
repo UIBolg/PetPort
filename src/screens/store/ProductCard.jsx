@@ -6,7 +6,7 @@ export default function ProductCard({ product }) {
     <button
       type="button"
       onClick={() => navigate(`/store/item/${product.id}`)}
-      className="bg-white rounded-xl shadow-card border border-black/[0.045] overflow-hidden text-left flex flex-col w-[106px] shrink-0"
+      className="bg-card rounded-xl shadow-card border border-black/[0.045] overflow-hidden text-left flex flex-col w-[106px] shrink-0"
     >
       <img src={product.image} alt={product.name} className="w-full aspect-square object-cover" />
       <div className="p-2.5">

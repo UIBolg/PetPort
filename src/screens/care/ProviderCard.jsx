@@ -32,7 +32,7 @@ export default function ProviderCard({ provider, onClick }) {
       tabIndex={0}
       onClick={onClick}
       onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && onClick?.()}
-      className="w-full bg-white rounded-xl shadow-card border border-black/[0.045] p-3 flex gap-3 text-left cursor-pointer"
+      className="w-full bg-card rounded-xl shadow-card border border-black/[0.045] p-3 flex gap-3 text-left cursor-pointer"
     >
       <img src={provider.image} alt={provider.name} className="size-[97px] rounded-lg object-cover shrink-0" />
       <div className="flex-1 min-w-0 py-1">
