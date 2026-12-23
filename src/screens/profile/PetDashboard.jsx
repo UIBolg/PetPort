@@ -59,12 +59,13 @@ export default function PetDashboard() {
             key={p.id}
             type="button"
             onClick={() => navigate(`/profile/${p.id}`)}
-            className={p.id === pet.id ? 'opacity-100' : 'opacity-70'}
+            className={`rounded-full ${p.id === pet.id ? 'p-[2px] opacity-100' : 'opacity-70'}`}
+            style={p.id === pet.id ? { background: 'var(--gradient-primary)' } : undefined}
           >
             <img
               src={p.avatar}
               alt={p.name}
-              className={`size-12 rounded-full object-cover ${p.id === pet.id ? 'ring-2 ring-primary' : ''}`}
+              className={`size-12 rounded-full object-cover block ${p.id === pet.id ? 'ring-2 ring-card' : ''}`}
             />
           </button>
         ))}

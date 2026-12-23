@@ -152,7 +152,8 @@ export default function SalonDetailScreen({ initialTab = 'About' }) {
         <button
           type="button"
           onClick={handleBook}
-          className="w-full h-[50px] rounded-lg bg-primary text-white text-base font-medium shadow-[var(--shadow-button)] mt-4"
+          className="w-full h-[50px] rounded-lg text-white text-base font-medium shadow-[inset_0_1px_0_rgba(255,255,255,0.25)] mt-4"
+          style={{ background: 'var(--gradient-primary)' }}
         >
           {booked ? 'Booked ✓' : 'Book Appointment'}
         </button>

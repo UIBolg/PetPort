@@ -68,7 +68,8 @@ export default function Cart() {
 
           <button
             type="button"
-            className="w-full h-[50px] rounded-lg bg-primary text-white text-base font-medium shadow-[var(--shadow-button)] mt-2"
+            className="w-full h-[50px] rounded-lg text-white text-base font-medium shadow-[inset_0_1px_0_rgba(255,255,255,0.25)] mt-2"
+            style={{ background: 'var(--gradient-primary)' }}
           >
             Checkout
           </button>

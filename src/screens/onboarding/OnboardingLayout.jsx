@@ -39,7 +39,8 @@ export default function OnboardingLayout({
         <button
           type="button"
           onClick={onPrimary || (() => navigate(-1))}
-          className="h-[50px] rounded-lg bg-primary text-surface-alt text-base font-medium shadow-[var(--shadow-button)]"
+          className="h-[50px] rounded-lg text-surface-alt text-base font-medium shadow-[inset_0_1px_0_rgba(255,255,255,0.25)]"
+          style={{ background: 'var(--gradient-primary)' }}
         >
           {primaryLabel}
         </button>

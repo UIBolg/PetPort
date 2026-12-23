@@ -28,12 +28,13 @@ export default function Dashboard() {
                 setSelectedPetId(pet.id);
                 navigate(`/profile/${pet.id}`);
               }}
-              className="shrink-0"
+              className="shrink-0 rounded-full p-[2px]"
+              style={{ background: 'var(--gradient-primary)' }}
             >
               <img
                 src={pet.avatar}
                 alt={pet.name}
-                className="size-12 rounded-full object-cover ring-2 ring-primary"
+                className="size-12 rounded-full object-cover ring-2 ring-card block"
               />
             </button>
           ))}
@@ -56,11 +57,12 @@ export default function Dashboard() {
           <button
             type="button"
             onClick={() => navigate('/care/upcoming')}
-            className="w-full bg-primary rounded-xl shadow-card border border-black/[0.045] p-4 flex items-center justify-between text-left"
+            className="w-full rounded-xl border border-black/[0.045] p-4 flex items-center justify-between text-left shadow-[inset_0_1px_0_rgba(255,255,255,0.2)]"
+            style={{ background: 'var(--gradient-primary)' }}
           >
             <div>
               <div className="flex items-center gap-2 text-white">
-                <span className="size-6 rounded-full bg-card/30 flex items-center justify-center shrink-0">
+                <span className="size-6 rounded-full bg-white/25 flex items-center justify-center shrink-0">
                   <SyringeIcon className="size-3.5" />
                 </span>
                 <span className="text-sm font-medium">{nextAppointment.title}</span>

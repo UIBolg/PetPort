@@ -23,7 +23,14 @@
   --color-accent-amber: #F2B35C;
   --color-accent-amber-tint: rgba(242, 179, 92, 0.18);
 
+  --color-gold: #C9A357;
+  --color-gold-soft: #E4C988;
+  --color-gold-tint: rgba(201, 163, 87, 0.14);
+
   --color-card-border: rgba(53, 58, 64, 0.045);
+
+  --gradient-primary: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+  --gradient-gold: linear-gradient(135deg, var(--color-gold-soft) 0%, var(--color-gold) 100%);
 
   --shadow-card: none;
   --shadow-button: none;
@@ -32,6 +39,10 @@
 html, body {
   height: 100%;
   background: #e9e9f2;
+}
+
+h1 {
+  letter-spacing: -0.01em;
 }
 
 #root {

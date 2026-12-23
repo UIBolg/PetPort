@@ -97,7 +97,10 @@ export default function StoreHome() {
           >
             <img src={deal.image} alt="" className="size-[61px] rounded-lg object-cover shrink-0" />
             <div className="flex-1 min-w-0">
-              <span className="inline-block text-[10px] font-medium text-white bg-[#FFC727] rounded px-2 py-0.5 mb-1">
+              <span
+                className="inline-block text-[10px] font-semibold text-white rounded px-2 py-0.5 mb-1"
+                style={{ background: 'var(--gradient-gold)' }}
+              >
                 Limited Offer
               </span>
               <p className="text-xs font-bold text-ink">Buy 1 Get 1 Free on Dry Food!</p>

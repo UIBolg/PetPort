@@ -12,6 +12,7 @@ import {
   PlusIcon,
   ChevronRightIcon,
   LogoutIcon,
+  StarIcon,
 } from '../components/Icons';
 import { pets } from '../data/mockData';
 import ownerAvatar from '../assets/owner-avatar.png';
@@ -81,7 +82,13 @@ export default function Settings() {
           <img src={ownerAvatar} alt="Hanna Franci" className="size-13 rounded-full object-cover shrink-0" />
           <div className="flex-1 min-w-0">
             <p className="text-sm font-medium text-ink truncate">Hanna Franci</p>
-            <p className="text-xs font-medium text-[#FFCC00]">Premium Member</p>
+            <span
+              className="inline-flex items-center gap-1 mt-1 px-2 py-0.5 rounded-full text-[10px] font-semibold text-white"
+              style={{ background: 'var(--gradient-gold)' }}
+            >
+              <StarIcon className="size-2.5" />
+              Premium Member
+            </span>
           </div>
           <button
             type="button"
