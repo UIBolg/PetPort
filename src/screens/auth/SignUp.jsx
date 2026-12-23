@@ -34,8 +34,7 @@ export default function SignUp() {
 
           <button
             type="submit"
-            className="h-[50px] mt-2 rounded-lg text-surface-alt text-base font-medium shadow-[inset_0_1px_0_rgba(255,255,255,0.25)]"
-            style={{ background: 'var(--gradient-primary)' }}
+            className="h-[50px] mt-2 rounded-lg bg-primary text-surface-alt text-base font-medium"
           >
             Sign Up
           </button>

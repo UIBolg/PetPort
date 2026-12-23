@@ -83,8 +83,8 @@ export default function Settings() {
           <div className="flex-1 min-w-0">
             <p className="text-sm font-medium text-ink truncate">Hanna Franci</p>
             <span
-              className="inline-flex items-center gap-1 mt-1 px-2 py-0.5 rounded-full text-[10px] font-semibold text-white"
-              style={{ background: 'var(--gradient-gold)' }}
+              className="inline-flex items-center gap-1 mt-1 text-[10px] font-medium uppercase tracking-wide"
+              style={{ color: 'var(--color-gold)' }}
             >
               <StarIcon className="size-2.5" />
               Premium Member

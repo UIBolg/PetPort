@@ -84,8 +84,7 @@ export default function ItemDetails() {
         <button
           type="button"
           onClick={handleAdd}
-          className="w-full h-[50px] rounded-lg text-white text-base font-medium shadow-[inset_0_1px_0_rgba(255,255,255,0.25)] mt-6"
-          style={{ background: 'var(--gradient-primary)' }}
+          className="w-full h-[50px] rounded-lg bg-primary text-white text-base font-medium mt-6"
         >
           {added ? 'Added to Cart ✓' : 'Add to Cart'}
         </button>

@@ -10,8 +10,8 @@
   --color-primary-dark: #7A7BE8;
   --color-ink: #353A40;
   --color-muted: #ADADAD;
-  --color-surface: #F9F9F9;
-  --color-surface-alt: #F5F5F5;
+  --color-surface: #FAF7F1;
+  --color-surface-alt: #F2EADD;
   --color-card: #FAFAFF;
   --color-danger: #FF3B30;
   --color-success: #34C759;
@@ -30,7 +30,6 @@
   --color-card-border: rgba(53, 58, 64, 0.045);
 
   --gradient-primary: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
-  --gradient-gold: linear-gradient(135deg, var(--color-gold-soft) 0%, var(--color-gold) 100%);
 
   --shadow-card: none;
   --shadow-button: none;

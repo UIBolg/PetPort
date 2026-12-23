@@ -12,8 +12,7 @@ export default function CalendarList() {
       fab={
         <button
           type="button"
-          className="size-12 rounded-full text-white flex items-center justify-center shadow-lg"
-          style={{ background: 'var(--gradient-primary)' }}
+          className="size-12 rounded-full bg-primary text-white flex items-center justify-center shadow-lg"
         >
           <PlusIcon className="size-5" />
         </button>

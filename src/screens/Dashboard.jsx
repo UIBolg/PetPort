@@ -57,8 +57,7 @@ export default function Dashboard() {
           <button
             type="button"
             onClick={() => navigate('/care/upcoming')}
-            className="w-full rounded-xl border border-black/[0.045] p-4 flex items-center justify-between text-left shadow-[inset_0_1px_0_rgba(255,255,255,0.2)]"
-            style={{ background: 'var(--gradient-primary)' }}
+            className="w-full bg-primary rounded-xl border border-black/[0.045] p-4 flex items-center justify-between text-left"
           >
             <div>
               <div className="flex items-center gap-2 text-white">

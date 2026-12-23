@@ -98,8 +98,8 @@ export default function StoreHome() {
             <img src={deal.image} alt="" className="size-[61px] rounded-lg object-cover shrink-0" />
             <div className="flex-1 min-w-0">
               <span
-                className="inline-block text-[10px] font-semibold text-white rounded px-2 py-0.5 mb-1"
-                style={{ background: 'var(--gradient-gold)' }}
+                className="inline-block text-[10px] font-medium uppercase tracking-wide rounded px-2 py-0.5 mb-1 border"
+                style={{ color: 'var(--color-gold)', borderColor: 'var(--color-gold)' }}
               >
                 Limited Offer
               </span>
