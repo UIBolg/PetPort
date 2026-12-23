@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import Screen from '../components/Screen';
 import ScreenHeader from '../components/ScreenHeader';
 import {
@@ -10,6 +11,7 @@ import {
   EditIcon,
   PlusIcon,
   ChevronRightIcon,
+  LogoutIcon,
 } from '../components/Icons';
 import { pets } from '../data/mockData';
 import ownerAvatar from '../assets/owner-avatar.png';
@@ -66,6 +68,7 @@ function ToggleRow({ icon: Icon, label, checked, onChange }) {
 }
 
 export default function Settings() {
+  const navigate = useNavigate();
   const [dailyReminders, setDailyReminders] = useState(true);
   const [appointmentReminders, setAppointmentReminders] = useState(true);
 
@@ -116,6 +119,15 @@ export default function Settings() {
           <SettingsRow icon={HelpIcon} label="Help & Support" />
           <SettingsRow icon={InfoIcon} label="About" />
         </Card>
+
+        <button
+          type="button"
+          onClick={() => navigate('/login')}
+          className="bg-white rounded-lg shadow-card p-4 flex items-center justify-center gap-2 text-danger text-sm font-medium"
+        >
+          <LogoutIcon className="size-4" />
+          Log Out
+        </button>
       </div>
     </Screen>
   );
